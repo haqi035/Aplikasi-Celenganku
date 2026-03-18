@@ -2,6 +2,13 @@
 
 Aplikasi mobile berbasis Flutter untuk membantu pengguna mengelola tabungan secara terencana dengan konsep target barang.
 
+---
+<p align="center">
+   <img src="https://github.com/user-attachments/assets/e0ba1a7c-c469-44d8-ae88-a3574f65cc38" width="30%"/>
+   <img src="https://github.com/user-attachments/assets/ff7fdd0d-0fbe-4adb-adcc-74bcdf31c9ab" width="30%"/>
+  <img src="https://github.com/user-attachments/assets/3a615f74-d187-416b-ac1c-96feacf04787" width="30%"/>
+</p>
+---
 ## Fitur
 
 - ✅ **Manajemen Item Tabungan**: Tambah, edit, dan hapus item barang yang ingin dibeli
